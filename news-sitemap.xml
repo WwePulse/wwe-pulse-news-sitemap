@@ -3,4 +3,16 @@
     xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
     xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 
+  <url>
+    <loc>https://wwepulsetoday.blogspot.com/2026/11/rey-mysterio-final-wwe-farewell-mexico-city-2027-wwe-news.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>WWE Pulse Today</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29T17:21:28Z</news:publication_date>
+      <news:title>Rey Mysterio’s WWE Farewell Just Became Real — And One Detail Makes It Even More Special</news:title>
+    </news:news>
+  </url>
+
 </urlset>
